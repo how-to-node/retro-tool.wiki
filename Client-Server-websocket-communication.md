@@ -1,0 +1,17 @@
+## Server Side events
+- ```connection:accepted```
+  - When: User has successfully logged in
+  - What:
+    - ```name```
+    - ```owner```
+    - ```participants```
+    - ```status```
+    - ```items```
+    - ```items.positives```
+    - ```items.positives[].author```
+    - ```items.positives[].description```
+    - ```items.positives[].sign```
+    - ```items.negatives```    
+    - ```items.negatives[].author```
+    - ```items.negatives[].description```
+    - ```items.negatives[].sign```
