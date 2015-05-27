@@ -42,7 +42,7 @@
 - **item:added**
   - When: Someone has added a new item to the retro
   - What: 
-    - ```.id```: *Number* Item's id
+    - ```id```: *Number* Item's id
     - ```author```: *String* Item author's username
     - ```description```: *String* Item's content
     - ```sign```: *String* Could be one of these:
