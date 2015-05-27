@@ -1,4 +1,4 @@
-## Server Side events
+## Server side events
 
 - **connection:accepted**
   - When: User has successfully logged in
@@ -14,13 +14,13 @@
     - ```items```: *Object* Contains all items
     - ```items.positives```: *Array* List of positive items
     - ```items.positives[].author```: *String* Item author's username
-    - ```items.positives[].description```: *String* Item content
+    - ```items.positives[].description```: *String* Item's content
     - ```items.positives[].sign```: *String* Could be one of these:
       - ```positive```
       - ```negative```
     - ```items.negatives```: *Array* List of negative items
     - ```items.negatives[].author```: *String* Item author's username
-    - ```items.negatives[].description```: *String* Item content
+    - ```items.negatives[].description```: *String* Item's content
     - ```items.negatives[].sign```: *String* Could be one of these:
       - ```positive```
       - ```negative```
@@ -41,8 +41,21 @@
   - When: Someone has added a new item to the retro
   - What: 
     - ```author```: *String* Item author's username
-    - ```description```: *String* Item content
+    - ```description```: *String* Item's content
     - ```sign```: *String* Could be one of these:
       - ```positive```
       - ```negative```
 
+## Client side events
+
+- **join:retro**
+  - When: Client wants to join specified retro room
+  - What: *String* Room name
+
+- **item:add**
+  - When: Guest wants to add an item to the retro
+  - What:
+    - ```description```: *String* Item's content
+    - ```sign```: *String* Could be one of these:
+      - ```positive```
+      - ```negative```
