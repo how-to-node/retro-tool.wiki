@@ -25,6 +25,10 @@
       - ```positive```
       - ```negative```
 
+- **connection:refused**
+  - When: Guest can't join the retro
+  - What: *String* Error message
+
 - **user:joined**
   - When: Another user has joined the room
   - What: *String* Joining guest's username
