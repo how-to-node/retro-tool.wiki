@@ -1,5 +1,6 @@
 ## Server Side events
-- ```connection:accepted```
+
+- **connection:accepted**
   - When: User has successfully logged in
   - What:
     - ```name```
@@ -16,15 +17,15 @@
     - ```items.negatives[].description```
     - ```items.negatives[].sign```
 
-- ```user:joined```
+- **user:joined**
   - When: Another user has joined the room
   - What: Username (*String*)
 
-- ```user:left```
+- **user:left**
   - When: Another user has left the room
   - What: Username (*String*)
 
-- ```item:added```
+- **item:added**
   - When: Someone has added a new item to the retro
   - What: 
     - ```author``` *String* Item author's username
