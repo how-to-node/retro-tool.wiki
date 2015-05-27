@@ -13,12 +13,14 @@
       - ```closed```
     - ```items```: *Object* Contains all items
     - ```items.positives```: *Array* List of positive items
+    - ```items.positives[].id```: *Number* Item's id
     - ```items.positives[].author```: *String* Item author's username
     - ```items.positives[].description```: *String* Item's content
     - ```items.positives[].sign```: *String* Could be one of these:
       - ```positive```
       - ```negative```
     - ```items.negatives```: *Array* List of negative items
+    - ```items.negatives[].id```: *Number* Item's id
     - ```items.negatives[].author```: *String* Item author's username
     - ```items.negatives[].description```: *String* Item's content
     - ```items.negatives[].sign```: *String* Could be one of these:
@@ -40,6 +42,7 @@
 - **item:added**
   - When: Someone has added a new item to the retro
   - What: 
+    - ```.id```: *Number* Item's id
     - ```author```: *String* Item author's username
     - ```description```: *String* Item's content
     - ```sign```: *String* Could be one of these:
