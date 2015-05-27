@@ -49,6 +49,10 @@
       - ```positive```
       - ```negative```
 
+- **item:removed**
+  - When: Someone has removed an item
+  - What: *Number* item's id
+
 ## Client side events
 
 - **join:retro**
@@ -62,3 +66,7 @@
     - ```sign```: *String* Could be one of these:
       - ```positive```
       - ```negative```
+
+- **item:remove**
+  - When: Guest wants to remove an item
+  - What: *Number* Item's id
